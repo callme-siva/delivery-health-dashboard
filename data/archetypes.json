@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "version": "1.0.0",
+  "archetypes": [
+    {
+      "schema_version": "1.0.0",
+      "scenario_id": "nexus-bank",
+      "organization": "Nexus Bank",
+      "data_classification": "synthetic",
+      "generator": "archetypes.json@seed-20261004",
+      "shape": "Regulated enterprise",
+      "team_count": 14,
+      "typical_problem": "Long review/approval queues, dependency waits",
+      "teams": [
+        "Team Alpha",
+        "Team Beta",
+        "Team Gamma",
+        "Team Delta",
+        "Team Epsilon",
+        "Team Zeta",
+        "Team Eta",
+        "Team Theta",
+        "Team Iota",
+        "Team Kappa",
+        "Team Lambda",
+        "Team Mu",
+        "Team Nu",
+        "Team Xi"
+      ],
+      "regions": ["Region A", "Region B"],
+      "metrics": {
+        "lead_time_days": 42.5,
+        "cycle_time_days": 28.0,
+        "flow_efficiency_pct": 14.5,
+        "change_failure_rate_pct": 4.2,
+        "deployment_frequency_per_month": 1.2,
+        "wip_item_count": 68,
+        "avg_queue_wait_days": 18.2
+      },
+      "bottlenecks": [
+        {
+          "stage": "Compliance Architecture Review",
+          "avg_wait_days": 9.5,
+          "contributing_factor": "Cross-squad architecture review queue backlog"
+        },
+        {
+          "stage": "Security Sign-off Gate",
+          "avg_wait_days": 8.7,
+          "contributing_factor": "Batch approval process at end of release cycle"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0.0",
+      "scenario_id": "apex-fintech",
+      "organization": "Apex FinTech",
+      "data_classification": "synthetic",
+      "generator": "archetypes.json@seed-20261004",
+      "shape": "High-velocity scale-up",
+      "team_count": 4,
+      "typical_problem": "Rising change failure rate, context switching",
+      "teams": [
+        "Team Alpha",
+        "Team Beta",
+        "Team Gamma",
+        "Team Delta"
+      ],
+      "regions": ["Region A"],
+      "metrics": {
+        "lead_time_days": 3.8,
+        "cycle_time_days": 2.1,
+        "flow_efficiency_pct": 48.0,
+        "change_failure_rate_pct": 21.4,
+        "deployment_frequency_per_month": 84.0,
+        "wip_item_count": 32,
+        "avg_queue_wait_days": 0.8
+      },
+      "bottlenecks": [
+        {
+          "stage": "Production Incident Triage",
+          "avg_wait_days": 1.2,
+          "contributing_factor": "Frequent rollbacks due to incomplete integration test coverage"
+        },
+        {
+          "stage": "Context Switching",
+          "avg_wait_days": 0.9,
+          "contributing_factor": "Concurrent high-priority interrupt work across 4 services"
+        }
+      ]
+    },
+    {
+      "schema_version": "1.0.0",
+      "scenario_id": "aero-logistics",
+      "organization": "AeroLogistics",
+      "data_classification": "synthetic",
+      "generator": "archetypes.json@seed-20261004",
+      "shape": "Legacy monolith migration",
+      "team_count": 6,
+      "typical_problem": "Manual regression, high work-item age",
+      "teams": [
+        "Team Alpha",
+        "Team Beta",
+        "Team Gamma",
+        "Team Delta",
+        "Team Epsilon",
+        "Team Zeta"
+      ],
+      "regions": ["Region A", "Region B", "Region C"],
+      "metrics": {
+        "lead_time_days": 31.0,
+        "cycle_time_days": 19.5,
+        "flow_efficiency_pct": 22.0,
+        "change_failure_rate_pct": 11.8,
+        "deployment_frequency_per_month": 3.5,
+        "wip_item_count": 54,
+        "avg_queue_wait_days": 12.4
+      },
+      "bottlenecks": [
+        {
+          "stage": "Manual End-to-End Regression",
+          "avg_wait_days": 7.8,
+          "contributing_factor": "Monolithic staging environment shared across 6 squads"
+        },
+        {
+          "stage": "Data Migration Dependency",
+          "avg_wait_days": 4.6,
+          "contributing_factor": "Legacy schema locks during deployment window"
+        }
+      ]
+    }
+  ]
+}

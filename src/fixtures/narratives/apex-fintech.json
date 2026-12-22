@@ -1,0 +1,28 @@
+{
+  "scenario_id": "apex-fintech",
+  "provenance": "synthetic-prewritten",
+  "provider": "none",
+  "model": null,
+  "team_brief": "Team Alpha's deployments got larger: the average deployment now carries 5 changes, up from about 2.8, comparing the last 4 weeks with the 8 weeks before. In the same period the share of deployments that failed rose from 13% to 30%. Larger batches may be contributing to the higher failure rate, since a failed release now involves more changes to untangle. The other three teams show no significant change.",
+  "manager_brief": "One of four teams, Team Alpha, shows a higher change fail rate: 30% of its recent deployments failed, up from 13%. Its deployments also grew from about 2.8 changes to 5 each. This looks like a release-size question rather than a quality problem across the department, and the other teams are stable.",
+  "items": [
+    {
+      "finding_id": "apex-fintech:team-alpha:batch_size",
+      "retro_questions": [
+        "When did our deployments start carrying more changes, and what led to that?",
+        "What would it take to release every change on its own as soon as it is ready?",
+        "Which checks or approvals make us wait and bundle changes together?"
+      ],
+      "experiment": "For two weeks, release finished changes the same day where possible and record how many changes each deployment carries."
+    },
+    {
+      "finding_id": "apex-fintech:team-alpha:change_failure_rate",
+      "retro_questions": [
+        "What did the failed deployments of the last 4 weeks have in common?",
+        "How quickly could we tell a deployment had failed, and what did we do next?",
+        "Which test or check would have caught the most failures before release?"
+      ],
+      "experiment": "For two weeks, hold a ten-minute review after every failed deployment and write down one change to the release steps."
+    }
+  ]
+}

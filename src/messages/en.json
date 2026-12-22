@@ -1,0 +1,141 @@
+{
+  "_meta": {
+    "locale": "en",
+    "description": "Every user-facing message in the app. Edit wording here, never in components. Add a locale by copying this file (e.g. nl.json) with the same keys and the same {placeholders}."
+  },
+  "error.key_missing": {
+    "title": "No API key added",
+    "detail": "Live AI needs your own key. Everything else works without one.",
+    "action": "Add a key, or keep using the offline demo."
+  },
+  "error.key_invalid": {
+    "title": "The provider rejected your key",
+    "detail": "{provider} said the key is not valid. Nothing was stored.",
+    "action": "Check the key and try again, or switch to the offline demo."
+  },
+  "error.rate_limited": {
+    "title": "Too many requests",
+    "detail": "{provider} is limiting requests for this key right now.",
+    "action": "Wait a minute and retry, or switch to the offline demo."
+  },
+  "error.provider_timeout": {
+    "title": "The AI took too long to answer",
+    "detail": "No answer from {provider} after {seconds} seconds.",
+    "action": "Retry, or switch to the offline demo."
+  },
+  "error.provider_unavailable": {
+    "title": "The AI provider is unavailable",
+    "detail": "{provider} could not be reached.",
+    "action": "Retry later, or switch to the offline demo."
+  },
+  "error.output_invalid": {
+    "title": "The AI answer didn't pass our checks",
+    "detail": "It was not shown because it failed validation: {reason}.",
+    "action": "Retry, or use the sample answer instead."
+  },
+  "error.backend_not_configured": {
+    "title": "Live mode isn't set up here",
+    "detail": "This deployment has no backend address configured, so live requests can't be sent.",
+    "action": "Use the offline demo, or run the app locally."
+  },
+  "error.network_offline": {
+    "title": "You're offline",
+    "detail": "The app couldn't reach the network.",
+    "action": "Check your connection. Offline features still work."
+  },
+  "error.ollama_local_only": {
+    "title": "Ollama works only locally",
+    "detail": "The hosted demo can't reach a model running on your computer.",
+    "action": "Run the app locally to use Ollama, or pick another provider."
+  },
+  "error.import_missing_column": {
+    "title": "A required column is missing",
+    "detail": "The file has no '{column}' column.",
+    "action": "Pick a column for '{column}' in the mapping below, or use a sample."
+  },
+  "error.unknown": {
+    "title": "Something went wrong",
+    "detail": "An unexpected error occurred. Details are under 'Developer details'.",
+    "action": "Retry, or reload the page."
+  },
+  "warning.rows_skipped": {
+    "title": "Some rows were skipped",
+    "detail": "{imported} rows imported, {skipped} skipped ({reason}).",
+    "action": "View skipped rows"
+  },
+  "warning.partial_data": {
+    "title": "Results are indicative",
+    "detail": "{done} of {total} answered, so results may change.",
+    "action": "Continue answering"
+  },
+  "empty.no_data": {
+    "title": "No data yet",
+    "detail": "Load a sample or add your own data. It stays in your browser.",
+    "action": "Explore a sample"
+  },
+  "toast.exported": {
+    "title": "Exported",
+    "detail": "{file} was downloaded.",
+    "action": ""
+  },
+  "toast.saved": {
+    "title": "Saved",
+    "detail": "Your changes are saved in this browser.",
+    "action": ""
+  },
+  "error.import_unreadable": {
+    "title": "We couldn't read this file",
+    "detail": "It doesn't look like a CSV file ({reason}).",
+    "action": "Export it again as CSV from Jira or Azure DevOps, or use a sample."
+  },
+  "warning.insufficient_data": {
+    "title": "Not enough data to compare",
+    "detail": "{metric} for {team} has {n} items; we need at least {min}.",
+    "action": "Pick a longer period or another team."
+  },
+  "empty.custom_no_file": {
+    "title": "No data yet",
+    "detail": "Upload a CSV export from Jira or Azure DevOps. It stays in your browser.",
+    "action": "Upload CSV"
+  },
+  "error.wasm_failed": {
+    "title": "The analysis engine didn't start",
+    "detail": "Your browser couldn't load the in-browser database ({reason}).",
+    "action": "Reload the page, or try a current version of Chrome, Edge, Firefox or Safari."
+  },
+  "info.littles_law_caveat": {
+    "title": "An estimate, not a forecast",
+    "detail": "Little's Law holds only for a stable system: similar arrivals and departures, and no work abandoned.",
+    "action": ""
+  },
+  "toast.key_saved": {
+    "title": "API key set for this tab",
+    "detail": "It is kept in memory only and disappears when you close or reload the page.",
+    "action": ""
+  },
+  "toast.key_cleared": {
+    "title": "API key removed",
+    "detail": "Narratives go back to the sample and rule-based coaching questions.",
+    "action": ""
+  },
+  "toast.link_copied": {
+    "title": "Link copied",
+    "detail": "It opens this exact view: scenario, team and week.",
+    "action": ""
+  },
+  "toast.file_imported": {
+    "title": "File imported",
+    "detail": "{imported} work items from {file} are ready.",
+    "action": ""
+  },
+  "empty.no_changes": {
+    "title": "Nothing changed significantly",
+    "detail": "For {team} and this period, no metric moved enough to flag.",
+    "action": "Try an earlier week, or look at the charts."
+  },
+  "error.chart_failed": {
+    "title": "This chart couldn't be drawn",
+    "detail": "Something went wrong while drawing it. The numbers are still available as a table.",
+    "action": "Switch to the table view, or reload the page."
+  }
+}

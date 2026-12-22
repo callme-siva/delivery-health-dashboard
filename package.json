@@ -1,0 +1,91 @@
+{
+  "name": "delivery-health-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.5.2",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=10.0.0"
+  },
+  "scripts": {
+    "predev": "node scripts/copy-duckdb.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/copy-duckdb.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "record-fixtures": "tsx scripts/record-fixtures.ts",
+    "generate": "tsx scripts/generate.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.127",
+    "@ai-sdk/google": "^4.0.148",
+    "@ai-sdk/groq": "^4.0.101",
+    "@ai-sdk/openai": "^4.0.143",
+    "@duckdb/duckdb-wasm": "1.33.1-dev57.0",
+    "@moatlab/flow-metrics": "workspace:^",
+    "@radix-ui/react-dialog": "^1.3.6",
+    "@radix-ui/react-label": "^2.1.21",
+    "@radix-ui/react-select": "^2.5.1",
+    "@radix-ui/react-slot": "^1.5.4",
+    "@radix-ui/react-tabs": "^1.2.6",
+    "ai": "^7.1.18",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "echarts": "^6.1.0",
+    "lucide-react": "^0.577.0",
+    "next": "15.5.31",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/eslintrc": "^3.3.7",
+    "@eslint/js": "^9.39.5",
+    "@playwright/test": "^1.66.1",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "autoprefixer": "^10.7.1",
+    "axe-core": "^4.14.1",
+    "dotenv": "^16.6.1",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "15.5.31",
+    "hyparquet-writer": "^0.16.13",
+    "jsdom": "^31.3.0",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "tailwindcss": "^3.4.19",
+    "tailwindcss-animate": "^1.0.7",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp",
+      "unrs-resolver"
+    ],
+    "overrides": {
+      "braces": ">=3.0.3",
+      "postcss": ">=8.5.18",
+      "jsondiffpatch": ">=0.7.6"
+    }
+  },
+  "license": "MIT"
+}

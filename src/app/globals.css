@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Telemetry console. Light = "ops paper", dark = near-black console.
+ * Tokens are HSL triplets so Tailwind can apply opacity (bg-critical/10).
+ * Status colours are always paired with an icon and a word, never colour alone.
+ */
+@layer base {
+  :root,
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --background: 220 23% 97%;
+    --foreground: 221 39% 11%;
+    --surface: 0 0% 100%;
+    --surface-hover: 214 26% 95%;
+    --surface-raised: 220 27% 96%;
+    --card: 0 0% 100%;
+    --card-foreground: 221 39% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 221 39% 11%;
+    --primary: 201 96% 32%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 26% 95%;
+    --secondary-foreground: 221 39% 11%;
+    --muted: 214 26% 95%;
+    --muted-foreground: 215 12% 40%;
+    --accent: 201 96% 32%;
+    --accent-foreground: 0 0% 100%;
+    --accent-muted: 201 80% 92%;
+    --success: 163 94% 24%;
+    --success-foreground: 0 0% 100%;
+    --warning: 26 90% 37%;
+    --warning-foreground: 0 0% 100%;
+    --critical: 345 83% 41%;
+    --critical-foreground: 0 0% 100%;
+    --destructive: 345 83% 41%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 19% 87%;
+    --input: 215 19% 87%;
+    --ring: 201 96% 32%;
+    --highlight: 48 96% 89%;
+    --radius: 0.5rem;
+    --font-display: var(--font-sans);
+  }
+
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --background: 213 29% 6%;
+    --foreground: 208 35% 93%;
+    --surface: 216 29% 10%;
+    --surface-hover: 215 30% 15%;
+    --surface-raised: 216 31% 13%;
+    --card: 216 29% 10%;
+    --card-foreground: 208 35% 93%;
+    --popover: 216 29% 10%;
+    --popover-foreground: 208 35% 93%;
+    --primary: 198 93% 60%;
+    --primary-foreground: 213 29% 6%;
+    --secondary: 215 30% 15%;
+    --secondary-foreground: 208 35% 93%;
+    --muted: 215 30% 15%;
+    --muted-foreground: 210 13% 60%;
+    --accent: 198 93% 60%;
+    --accent-foreground: 213 29% 6%;
+    --accent-muted: 200 60% 18%;
+    --success: 158 64% 52%;
+    --success-foreground: 213 29% 6%;
+    --warning: 43 96% 56%;
+    --warning-foreground: 213 29% 6%;
+    --critical: 351 95% 71%;
+    --critical-foreground: 213 29% 6%;
+    --destructive: 351 95% 71%;
+    --destructive-foreground: 213 29% 6%;
+    --border: 212 28% 17%;
+    --input: 212 28% 17%;
+    --ring: 198 93% 60%;
+    --highlight: 43 60% 16%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .theme-switching,
+  .theme-switching * {
+    transition: none !important;
+  }
+
+  .num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Print / PDF report */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  .print-page {
+    break-after: page;
+  }
+  .print-avoid-break {
+    break-inside: avoid;
+  }
+}

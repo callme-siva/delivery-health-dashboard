@@ -1,0 +1,37 @@
+{
+  "scenario_id": "nexus-bank",
+  "provenance": "synthetic-prewritten",
+  "provider": "none",
+  "model": null,
+  "team_brief": "Team Alpha's cycle time (85th percentile) rose from 19 to 25 days, comparing the last 4 weeks with the 8 weeks before. Time spent in review rose from 14 to 20 days over the same period, and the average number of items in progress grew from about 27 to 40. Waiting in review may be contributing to the longer cycle time, and more work in progress at the same pace tends to stretch cycle time too. The other four teams show no significant change.",
+  "manager_brief": "One of five teams, Team Alpha, shows a clear slowdown: finished work now takes about 25 days at the 85th percentile, up from 19. Items wait longer in review (20 days, up from 14) and more work is open at once (about 40 items, up from 27). This is a pattern worth a conversation about review capacity and approval steps, not a verdict on the team. The remaining teams are stable.",
+  "items": [
+    {
+      "finding_id": "nexus-bank:team-alpha:cycle_time_p85",
+      "retro_questions": [
+        "Where does a finished item spend most of its calendar time, and has that changed since the spring?",
+        "Which items in the last 4 weeks waited longest, and what did they have in common?",
+        "If we could remove one wait from the flow, which would shorten cycle time the most?"
+      ],
+      "experiment": "For two weeks, track every item's days in each state on the team board and review the longest three waits at each retrospective."
+    },
+    {
+      "finding_id": "nexus-bank:team-alpha:time_in_review_p85",
+      "retro_questions": [
+        "Who can review our work today, and how many reviews does each person hold at once?",
+        "What does an item need before a reviewer can approve it on the first pass?",
+        "Which reviews wait on an approval outside the team, and who could unblock them sooner?"
+      ],
+      "experiment": "For two weeks, set a team agreement that reviews start within one working day, and note each time that agreement is missed and why."
+    },
+    {
+      "finding_id": "nexus-bank:team-alpha:wip",
+      "retro_questions": [
+        "How many items are open per person right now, and what happens when one gets blocked?",
+        "What makes us start a new item before finishing the current ones?",
+        "Which open items could we stop or park without anyone noticing?"
+      ],
+      "experiment": "For two weeks, cap work in progress at the number of items the team had a month ago and discuss at each stand-up which item to finish first."
+    }
+  ]
+}

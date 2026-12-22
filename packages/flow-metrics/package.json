@@ -1,0 +1,11 @@
+{
+  "name": "@moatlab/flow-metrics",
+  "version": "0.1.0",
+  "description": "Flow and DORA delivery metrics: percentiles, cycle time, WIP, throughput, change detection. Pure TypeScript, zero dependencies.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "sideEffects": false
+}

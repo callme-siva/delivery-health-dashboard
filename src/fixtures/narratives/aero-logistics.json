@@ -1,0 +1,37 @@
+{
+  "scenario_id": "aero-logistics",
+  "provenance": "synthetic-prewritten",
+  "provider": "none",
+  "model": null,
+  "team_brief": "Team Alpha's work is taking much longer to finish: cycle time (85th percentile) went from 12 to 40 days, comparing the last 4 weeks with the 8 weeks before. Items in progress are getting older too (85th percentile age 26 days, now 41), and the average number of open items grew from about 21 to 39. Work that sits waiting, such as for manual regression testing, may be contributing. The other four teams show no significant change.",
+  "manager_brief": "One of five teams, Team Alpha, shows work piling up: open items grew from about 21 to 39, the oldest in-progress items are about 41 days old (up from 26), and finished items now take 40 days at the 85th percentile, up from 12. This is a pattern to explore with the team, starting with what happens to work after development ends. The remaining teams are stable.",
+  "items": [
+    {
+      "finding_id": "aero-logistics:team-alpha:cycle_time_p85",
+      "retro_questions": [
+        "Which finished items took longest in the last 4 weeks, and where did they wait?",
+        "What changed in how we work around the time cycle time began to grow?",
+        "How many days does a typical item spend waiting rather than being worked on?"
+      ],
+      "experiment": "For two weeks, mark on the board every item that waits more than 5 days and note what it is waiting for."
+    },
+    {
+      "finding_id": "aero-logistics:team-alpha:item_age_p85",
+      "retro_questions": [
+        "Which items in progress are oldest today, and who knows what each one is waiting for?",
+        "What would we need to decide to finish or drop each of the oldest items?",
+        "How do we find out about an item that has been stuck for two weeks?"
+      ],
+      "experiment": "For two weeks, review the five oldest in-progress items at every stand-up and agree one next step for each."
+    },
+    {
+      "finding_id": "aero-logistics:team-alpha:wip",
+      "retro_questions": [
+        "How many items are open per person, and how did that number grow?",
+        "What stops us from finishing items that are almost done?",
+        "Which open items no longer matter to anyone?"
+      ],
+      "experiment": "For two weeks, stop starting new items while more than 25 are open, and track what the team finishes instead."
+    }
+  ]
+}
