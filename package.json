@@ -63,7 +63,7 @@
     "dotenv": "^16.6.1",
     "eslint": "^9.39.5",
     "eslint-config-next": "15.5.31",
-    "hyparquet-writer": "^0.16.13",
+    "hyparquet-writer": "^0.18.10",
     "jsdom": "^31.3.0",
     "postcss": "^8.5.35",
     "prettier": "^3.10.3",
